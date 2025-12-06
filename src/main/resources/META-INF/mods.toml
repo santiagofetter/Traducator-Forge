@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="traductor"
+version="1.0.5"
+displayName="Traductor AI Simple"
+description='''Traductor automático para Minecraft y mods. Diccionario con 500+ términos.'''
+authors="elpavoreal"
+credits="Comunidad Minecraft"
+
+[[dependencies.traductor]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.10,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.traductor]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

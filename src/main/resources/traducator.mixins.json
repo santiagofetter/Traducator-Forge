@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.elpavoreal.traductor.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [],
+  "client": [
+    "MixinLanguageManager"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "traductor.refmap.json"
+}

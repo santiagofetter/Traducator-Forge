@@ -1,0 +1,9 @@
+{
+  "traductor.name": "Traductor AI",
+  "traductor.description": "Traductor automático en tiempo real",
+  "traductor.toggle": "Traductor %s",
+  "traductor.enabled": "ACTIVADO",
+  "traductor.disabled": "DESACTIVADO",
+  "traductor.clearcache": "Cache limpiada",
+  "traductor.language": "Idioma: %s"
+}
